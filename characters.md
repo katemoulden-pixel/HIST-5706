@@ -4,4 +4,4 @@ title: Characters
 permalink: /characters/
 ---
 
-- [Barbarian Gradbug]({{ '/characters/barbarian-gradbug/' | relative_url }})
+- [Barbarian Gradbug]({{'/characters/barbarian-gradbug/'|relative_url}})
