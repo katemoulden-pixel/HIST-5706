@@ -1,4 +1,7 @@
 ---
+layout: page
+title: Barbarian Gradbug
+permalink: /characters/barbarian-gradbug/
 dnd_character: true
 class: Barbarian
 background: Scribe
