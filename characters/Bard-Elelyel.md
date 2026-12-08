@@ -1,6 +1,5 @@
 ---
 title: Elelyel the Bard
----
 dnd_character: true
 class: Bard (College of Lore)
 level: 4
