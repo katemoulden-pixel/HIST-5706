@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Barbarian Gradbug
-permalink: /characters/barbarian-gradbug/
+---
 dnd_character: true
 class: Barbarian
 background: Scribe
@@ -84,7 +84,7 @@ traits:
   - Vitality of the Tree (start of rage, gain 4 temp. h.p.; each turn ally in 10 ft. can gain 2d6 temp h.p.)
   - Rage Effects [PHB 2024 p. 51]. Bonus action to begin, lasts 10 minutes if extended by attacking, forcing a save, or using a bonus action unless unconscious, or you choose to end it. • Advantage on STR checks and saves • +2 bonus on STR-based melee damage • Resistence (half damage) from bludgeoning, piercing, and slashing damage.
   - "Skilled Feat [PHB 2024, p. 201]: Additional proficiencies (Intimidation, Survival, and Animal Handling)."
----
+    
 **Scribe Background [PHB 2024, p. 184]**
 
 • **Ideal:** Integrity of work must be preserved above all. If it broke, destroy it and start anew.
