@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: character
 title: Barbarian Gradbug
 ---
 dnd_character: true
