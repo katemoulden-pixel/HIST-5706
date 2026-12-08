@@ -1,3 +1,4 @@
+---
 dnd_character: true
 class: Bard (College of Lore)
 level: 4
@@ -130,4 +131,4 @@ traits:
 
 Elelyel is a curator at Ingenium. They are introverted and driven and quite the perfectionist. They are best friends with . You think that Gradbug's approach to not trying to build on what came before disconcerting.
 
-
+---
