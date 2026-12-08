@@ -1,7 +1,4 @@
 ---
-layout: page
-title: Barbarian-Gradbug
----
 dnd_character: true
 class: Barbarian
 background: Scribe
