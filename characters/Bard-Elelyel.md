@@ -116,7 +116,7 @@ traits:
   - Fey Ancestry (vs. Charmed)
   - Keen Senses (Insight, Perception, Survival)
   - Trance (4 hrs. as 8 hrs. sleep)
-
+---
 **Scribe Background [PHB 2024, p. 184]**
 
 • **Traits:** Reputation for attracting trouble. Introverted nature.
