@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Characters
-permalink: _characters/
+permalink: /characters/
 ---
 
-[Barbarian-Gradbug.md](Barbarian-Gradbud.md)
+[/characters/Barbarian-Gradbug.md](characters/Barbarian-Gradbud.md)
