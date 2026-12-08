@@ -25,7 +25,7 @@ abilities:
   int: 10
   wis: 13
   cha: 8
-skills:
+skills (with proficiency):
   Animal Handling: true
   Athletics: true
   Intimidation: true
@@ -51,7 +51,8 @@ attacks:
   - name: Greataxe
     ability: str
     proficient: true
-    damage: 1d12
+    to_hit +5
+    damage: 1d12 +3
     damage_type: slashing
     properties:
       - two-handed
@@ -59,7 +60,8 @@ attacks:
   - name: Handaxe
     ability: str
     proficient: true
-    damage: 1d6
+    to_hit: +5
+    damage: 1d6 +3
     damage_type: slashing
     properties:
       - thrown
@@ -67,7 +69,8 @@ attacks:
   - name: Javelin
     ability: str
     proficient: true
-    damage: 1d6
+    to_hit: 5
+    damage: 1d6 +3
     damage_type: piercing
     properties:
       - thrown
