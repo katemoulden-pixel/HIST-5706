@@ -51,7 +51,6 @@ attacks:
   - name: Greataxe
     ability: str
     proficient: true
-    to_hit +5
     damage: 1d12 +3
     damage_type: slashing
     properties:
@@ -60,7 +59,6 @@ attacks:
   - name: Handaxe
     ability: str
     proficient: true
-    to_hit: +5
     damage: 1d6 +3
     damage_type: slashing
     properties:
@@ -69,7 +67,6 @@ attacks:
   - name: Javelin
     ability: str
     proficient: true
-    to_hit: 5
     damage: 1d6 +3
     damage_type: piercing
     properties:
