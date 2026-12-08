@@ -4,3 +4,8 @@ author: Kate
 title: "Adventures in Topic Modeling: A Dungeons and Dragons 5e (2024) One Shot"
 description: "1 Public Historian trying to make learning fun"
 ---
+
+collections:
+  characters:
+    output: true
+  
