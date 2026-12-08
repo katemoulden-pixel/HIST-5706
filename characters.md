@@ -4,4 +4,4 @@ title: Characters
 permalink: /characters/
 ---
 
-[/characters/Barbarian-Gradbug.md](characters/Barbarian-Gradbud.md)
+[Barbarian-Gradbug](_characters/Barbarian-Gradbug.md)
