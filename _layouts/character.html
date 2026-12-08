@@ -91,6 +91,7 @@ layout: page
       <th>Attack</th>
       <th>Ability</th>
       <th>Proficient</th>
+      <th>To_Hit</th>
       <th>Damage</th>
       <th>Properties</th>
     </tr>
@@ -101,6 +102,7 @@ layout: page
         <td>{{ atk.name }}</td>
         <td>{{ atk.ability | upcase }}</td>
         <td>{% if atk.proficient %}Yes{% else %}No{% endif %}</td>
+        <td>{atk.tohit}}</td>
         <td>{{ atk.damage }} {{ atk.damage_type }}</td>
         <td>{{ atk.properties | join: ", " }}</td>
       </tr>
