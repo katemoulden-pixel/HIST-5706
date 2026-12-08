@@ -1,0 +1,148 @@
+---
+layout: page
+---
+
+<h2>Character Stats</h2>
+<table>
+  <tbody>
+    <tr>
+      <th>Race &amp; Class</th>
+      <td>{{ page.race }} {{ page.class }} (Level {{ page.level }})</td>
+      <th>Background</th>
+      <td>{{ page.background }}</td>
+    </tr>
+    <tr>
+      <th>Armor Class</th>
+      <td>{{ page.ac }}</td>
+      <th>Hit Points</th>
+      <td>
+        {{ page.hp.current }}{% if page.hp.max > 0 %} / {{ page.hp.max }}{% endif %}
+        {% if page.hp.temp > 0 %}(+{{ page.hp.temp }} temp){% endif %}
+      </td>
+    </tr>
+    <tr>
+      <th>Hit Dice</th>
+      <td>{{ page.hit_dice.total }}{{ page.hit_dice.die }} (Used: {{ page.hit_dice.used }})</td>
+      <th>Age / Height</th>
+      <td>{{ page.age }} yrs / {{ page.height }} cm</td>
+    </tr>
+    <tr>
+      <th>Saving Throws</th>
+      <td>
+        {% assign first = true %}
+        {% for save in page.saving_throws %}
+          {% if save[1] %}
+            {% unless first %}, {% endunless %}{{ save[0] | upcase }}
+            {% assign first = false %}
+          {% endif %}
+        {% endfor %}
+      </td>
+      <th>Currency</th>
+      <td>
+        {% for coin in page.currency %}
+          {{ coin[1] }} {{ coin[0] | upcase }}{% unless forloop.last %}, {% endunless %}
+        {% endfor %}
+      </td>
+    </tr>
+    <tr>
+      <th>Skills</th>
+      <td colspan="3">
+        {% assign first = true %}
+        {% for skill in page.skills %}
+          {% if skill[1] %}
+            {% unless first %}, {% endunless %}{{ skill[0] }}
+            {% assign first = false %}
+          {% endif %}
+        {% endfor %}
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+{% if page.abilities %}
+<h3>Abilities</h3>
+<table>
+  <thead>
+    <tr>
+      {% for ability in page.abilities %}
+        <th>{{ ability[0] | upcase }}</th>
+      {% endfor %}
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      {% for ability in page.abilities %}
+        {% assign mod = ability[1] | minus: 10 | divided_by: 2 %}
+        <td>
+          {{ ability[1] }}
+          ({% if mod >= 0 %}+{% endif %}{{ mod }})
+        </td>
+      {% endfor %}
+    </tr>
+  </tbody>
+</table>
+{% endif %}
+
+{% if page.attacks %}
+<h3>Attacks</h3>
+<table>
+  <thead>
+    <tr>
+      <th>Attack</th>
+      <th>Ability</th>
+      <th>Proficient</th>
+      <th>Damage</th>
+      <th>Properties</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for atk in page.attacks %}
+      <tr>
+        <td>{{ atk.name }}</td>
+        <td>{{ atk.ability | upcase }}</td>
+        <td>{% if atk.proficient %}Yes{% else %}No{% endif %}</td>
+        <td>{{ atk.damage }} {{ atk.damage_type }}</td>
+        <td>{{ atk.properties | join: ", " }}</td>
+      </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endif %}
+
+<h3>Features, Proficiencies &amp; Gear</h3>
+<table>
+  <tbody>
+    {% if page.proficiencies %}
+    <tr>
+      <th>Proficiencies</th>
+      <td>
+        <ul>
+          {% for item in page.proficiencies %}<li>{{ item }}</li>{% endfor %}
+        </ul>
+      </td>
+    </tr>
+    {% endif %}
+    {% if page.traits %}
+    <tr>
+      <th>Traits</th>
+      <td>
+        <ul>
+          {% for trait in page.traits %}<li>{{ trait }}</li>{% endfor %}
+        </ul>
+      </td>
+    </tr>
+    {% endif %}
+    {% if page.inventory %}
+    <tr>
+      <th>Inventory</th>
+      <td>
+        <ul>
+          {% for item in page.inventory %}<li>{{ item }}</li>{% endfor %}
+        </ul>
+      </td>
+    </tr>
+    {% endif %}
+  </tbody>
+</table>
+
+{{ content }}
