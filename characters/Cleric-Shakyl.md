@@ -1,4 +1,6 @@
 ---
+layout: character
+title: "Cleric: Shakyl"
 dnd_character: true
 class: Cleric (Light Domain)
 level: 4
@@ -17,7 +19,7 @@ abilities:
   int: 10
   wis: 18
   cha: 13
-skills:
+skillsp:
   Persuasion: true
   History: true
   Insight: true
@@ -43,14 +45,16 @@ attacks:
   - name: Mace
     ability: str
     proficient: true
-    damage: 1d6
+    to_hit: +3
+    damage: 1d6 +1
     damage_type: bludgeoning
     properties:
       - light
   - name: Light Crossboq
     ability: dex
     proficient: true
-    damage: 1d8
+    to_hit; 1
+    damage: 1d8 
     damage_type: piercing
     properties: []
   - name: Sacred Flame
@@ -59,7 +63,6 @@ attacks:
     damage: 1d8
     damage_type: radiant
     properties: []
-spellcasting: wis
 height: 99
 traits:
   - "Magic Initiate (Cleric) [PHB 2024, p. 201]: Know Toll the Dead and Spare the Dying cantrips, and can cast Cure Wounds once betw. long rests (or with a spell slot). Your spell attack bonus is +2 and Spell Save is DC 10."
@@ -74,31 +77,34 @@ traits:
   - Radiance of the Dawn (Channel Divinity to end Darkness; 2d10+4Levl radiant damage, CON save for half damage)
   - Warding Flare (4 times betw. long rests, reaction to give attack disadv.)
 spells:
+sability: wis
+ssave: 14
+sattack: 6
   cantrips:
     - name: Guidance
-      link: ""
+      link: https://open5e.com/spells/srd-2024_guidance
     - name: Light
-      link: ""
+      link: https://open5e.com/spells/srd-2024_light
     - name: Resistance
-      link: ""
+      link: https://roll20.net/compendium/dnd5e/Resistance#content
     - name: Sacred Flame
-      link: ""
+      link: https://open5e.com/spells/srd_sacred-flame
     - name: Spare the Dying
-      link: ""
+      link: https://open5e.com/spells/srd_spare-the-dying
     - name: Thaumaturgy
-      link: ""
+      link: https://open5e.com/spells/srd_thaumaturgy
     - name: Toll the Dead
-      link: ""
+      link: https://dnd2024.wikidot.com/spell:toll-the-dead
   lvl1:
     total_slots: 4
     slots_expended: 0
     learned:
       - name: Burning Hands
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd_burning-hands
       - name: Cure Wounds
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd_cure-wounds
       - name: Faerie Fire
         prepared: true
         link: ""
@@ -107,26 +113,26 @@ spells:
         link: ""
       - name: Healing Word
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd_healing-word
       - name: Sanctuary
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd_sanctuary
       - name: Shield of Faith
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd_shield-of-faith
   lvl2:
     total_slots: 3
     slots_expended: 0
     learned:
       - name: Enhace Ability
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd_enhance-ability
       - name: Lesser Restoration
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd_lesser-restoration
       - name: Scorching Ray
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd_scorching-ray
 ---
 (Renamed from Genloy the Happy, which I forgot to print and cannot get back! Sorry Shawn!)
 
