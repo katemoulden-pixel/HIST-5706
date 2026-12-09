@@ -26,7 +26,6 @@ abilities:
   wis: 13
   cha: 8
 skills:
-  Acrobatics: false
   Animal Handling: true
   Athletics: true
   Intimidation: true
