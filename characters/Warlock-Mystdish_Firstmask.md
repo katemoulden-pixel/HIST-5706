@@ -8,6 +8,7 @@ background: Scribe
 ac: 14
 race: Dwarf
 height: 121
+speed: 30
 hit_dice:
   total: 4
   used: 0
