@@ -37,6 +37,9 @@ skillsp:
   Religion: true
   Stealth: true
   Survival: true
+skillse:
+  Performance: true
+  Stealth: true
 saving_throws:
   dex: true
   cha: true
@@ -57,7 +60,8 @@ attacks:
   - name: Dagger
     ability: dex
     proficient: true
-    damage: 1d4
+    to_hit: +5
+    damage: 1d4+3
     damage_type: piercing
     properties:
       - thrown
@@ -66,7 +70,8 @@ attacks:
   - name: Dagger (offhand, two-weapon fighting as bonus action)
     ability: dex
     proficient: true
-    damage: 1d4
+    to_hit: +5
+    damage: 1d4+3
     damage_type: piercing
     properties:
       - light
@@ -74,40 +79,40 @@ attacks:
 spells:
   cantrips:
     - name: Vicious Mockery
-      link: https://open5e.com/spells/srd_vicious-mockery
+      link: https://open5e.com/spells/srd-2024_vicious-mockery
     - name: Dancing Lights
-      link: ""
+      link: https://open5e.com/spells/srd-2024_dancing-lights
     - name: Mage Hand
-      link: ""
+      link: https://open5e.com/spells/srd-2024_mage-hand
   lvl1:
     total_slots: 4
     slots_expended: 0
     learned:
       - name: Charm Person
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_charm-person
       - name: Color spray
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_color-spray
       - name: Dissonant Whispers
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_dissonant-whispers
       - name: Healing Word
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_healing-word
       - name: Faerie Fire
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_faerie-fire
   lvl2:
     total_slots: 3
     slots_expended: 0
     learned:
       - name: Blindness/Deafness
-        prepared: false
-        link: ""
+        prepared: true
+        link: https://open5e.com/spells/srd-2024_blindnessdeafness
       - name: See Invisibility
-        prepared: false
-        link: ""
+        prepared: ture
+        link: https://open5e.com/spells/srd-2024_see-invisibility
 traits:
   - Bardic Inspiration (d6) (3/day)
   - Cutting Words (reaction to use Bardic Die to change damage, ability check, or attack roll)
