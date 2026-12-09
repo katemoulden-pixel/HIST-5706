@@ -111,7 +111,7 @@ spells:
         prepared: true
         link: https://open5e.com/spells/srd-2024_blindnessdeafness
       - name: See Invisibility
-        prepared: ture
+        prepared: true
         link: https://open5e.com/spells/srd-2024_see-invisibility
 traits:
   - Bardic Inspiration (d6) (3/day)
