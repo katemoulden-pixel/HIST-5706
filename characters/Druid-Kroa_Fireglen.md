@@ -1,4 +1,6 @@
 ---
+layout: character
+title: Druid Kora Fireglen
 dnd_character: true
 class: Druid (Circle of Land)
 level: 4
@@ -46,14 +48,16 @@ attacks:
   - name: Scimitar
     ability: dex
     proficient: true
-    damage: 1d6
+    to_hit: 4
+    damage: 1d6 +2
     damage_type: slashing
     properties:
       - reach
   - name: Dagger
     ability: dex
     proficient: true
-    damage: 1d4
+    to_hit: 4
+    damage: 1d4 +2
     damage_type: piercing
     properties:
       - versatile
@@ -62,7 +66,8 @@ attacks:
   - name: Sling
     ability: dex
     proficient: true
-    damage: 1d4
+    to_hit: 4
+    damage: 1d4 +2 
     damage_type: bludgeoning
     properties:
       - finesse
@@ -80,57 +85,60 @@ traits:
   - Wild Companion (Find Familiar)
   - Circle of the (Temperate) Land Spells (always prepared; swap with long rest)
   - Land's Aid (for one Wild Shape, 10-ft. radius in 60 feet, 2d6 necrotic damage, CON save for half, and one target regains 2d6 h.p.)
-spellcasting: wis
+
 spells:
+  sability: wis
+  ssave: 13
+  sattack: 5
   cantrips:
     - name: Druidcraft
-      link: ""
+      link: https://open5e.com/spells/srd_druidcraft
     - name: Elementalism
-      link: ""
+      link: https://open5e.com/spells/srd-2024_elementalism
     - name: Produce Flame
-      link: ""
+      link: https://open5e.com/spells/srd-2024_produce-flame
     - name: Shocking Grasp
-      link: ""
+      link: https://open5e.com/spells/srd-2024_shocking-grasp
     - name: Starry Wisp
-      link: ""
+      link: https://open5e.com/spells/srd-2024_starry-wisp
   lvl1:
     total_slots: 4
     slots_expended: 0
     learned:
       - name: Create or Destroy Water
-        prepared: false
-        link: ""
+        prepared: true
+        link: https://open5e.com/spells/srd_create-or-destroy-water
       - name: Cure Wounds
-        prepared: false
-        link: ""
+        prepared: true
+        link: https://open5e.com/spells/srd_cure-wounds
       - name: Faerie Fire
-        prepared: false
-        link: ""
+        prepared: true
+        link: https://open5e.com/spells/srd_faerie-fire
       - name: Goodberry
-        prepared: false
-        link: ""
+        prepared: true
+        link: https://open5e.com/spells/srd_goodberry
       - name: Sleep
-        prepared: false
-        link: ""
+        prepared: true
+        link: https://open5e.com/spells/srd_sleep
       - name: Speak with Animals
-        prepared: false
-        link: ""
+        prepared: true
+        link: https://open5e.com/spells/srd_speak-with-animals
       - name: Thunderwave
-        prepared: false
-        link: ""
+        prepared: true
+        link: https://open5e.com/spells/srd-2024_thunderwave
   lvl2:
     total_slots: 3
     slots_expended: 0
     learned:
       - name: Augury
-        prepared: false
-        link: ""
+        prepared: true
+        link: https://open5e.com/spells/a5e-ag_augury
       - name: Flaming Sphere
-        prepared: false
-        link: ""
+        prepared: true
+        link: https://open5e.com/spells/srd-2024_flaming-sphere
       - name: Misty Step
-        prepared: false
-        link: ""
+        prepared: true
+        link: https://open5e.com/spells/srd-2024_misty-step
 ---
 **Scribe Background [PHB 2024, p. 184]**
 
