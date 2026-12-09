@@ -82,7 +82,7 @@ attacks:
     proficient: false
     to_hit: INT 12
     damage: 1d6
-    damage_type: psychic adn subtract 1d4 from next saving thow before end of next turn
+    damage_type: psychic and subtract 1d4 from next saving thow before end of next turn
     properties: []
   - name: Sneak Attack
     ability: ""
