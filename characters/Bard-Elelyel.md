@@ -7,6 +7,7 @@ level: 4
 background: Scribe
 ac: 14
 race: Drow Elf
+speed: 30
 age: 202
 height: 162.56
 hit_dice:
