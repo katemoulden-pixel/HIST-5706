@@ -14,3 +14,4 @@ permalink: /characters/
 - [Ranger Pete Swenwey](characters/Ranger-Pete_Swenewey.md)
 - [Rogue Nelluthien of House Bynua](characters/Rogue-Nelluthien_of_House_Bynua.md)
 - [Sorcerer Summer Thedetua](characters/Sorcerer-Summer_Thedetua.md)
+- [Warlock Mystdish Firstmask](characters/Warlock-Mystdish_Firstmask.md)
