@@ -9,3 +9,4 @@ permalink: /characters/
 - [Cleric Shakyl](characters/Cleric-Shakyl.md)
 - [Druid Kora Fireglen](characters/Druid-Kroa_Fireglen.md)
 - [Fighter Taylen Vereverly](characters/Fighter-TaylenVereverly.md)
+- [Monk-Luna](characters/Monk-Luna.md)
