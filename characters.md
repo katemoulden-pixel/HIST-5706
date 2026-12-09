@@ -15,4 +15,4 @@ permalink: /characters/
 - [Rogue Nelluthien of House Bynua](characters/Rogue-Nelluthien_of_House_Bynua.md)
 - [Sorcerer Summer Thedetua](characters/Sorcerer-Summer_Thedetua.md)
 - [Warlock Mystdish Firstmask](characters/Warlock-Mystdish_Firstmask.md)
-- [Wizard ARan of Chronias](characters/Wizard-Aran_of_Chronias.md)
+- [Wizard Aran of Chronias](characters/Wizard-Aran_of_Chronias.md)
