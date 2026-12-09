@@ -1,4 +1,6 @@
 ---
+layout: character
+title: Paladin Gurdin Westerlin
 dnd_character: true
 class: Paladin (Oath of Ancients)
 level: 4
@@ -21,7 +23,7 @@ abilities:
   int: 10
   wis: 14
   cha: 14
-skills:
+skillsp:
   Animal Handling: true
   Athletics: true
   Insight: true
@@ -47,20 +49,23 @@ attacks:
   - name: Longsword
     ability: str
     proficient: true
-    damage: 1d8
+    to_hit: 4
+    damage: 1d8 +2
     damage_type: slashing
     properties: []
   - name: Longsword (two handed)
     ability: str
     proficient: true
-    damage: 1d10
+    to_hit: 4
+    damage: 1d10 +2
     damage_type: slashing
     properties:
       - two-handed
   - name: Javelin
     ability: str
     proficient: true
-    damage: 1d6
+    to_hit: 4
+    damage: 1d6 +2
     damage_type: piercing
     properties:
       - thrown
@@ -78,37 +83,40 @@ traits:
   - Channel Divinity (2 uses betw. long rests)
   - "Channel Divinity: Divine Sense (bonus action to detect Celestials, Fiends, Undead within 60 ft.)"
   - Nature's Wrath (Channel Divinity to restrain enemies in vines)
-spellcasting: wis
+spellcasting: cha
 spells:
+  sability: cha
+  ssave: 12
+  sattack: 4
   cantrips: []
   lvl1:
     total_slots: 3
     slots_expended: 0
     learned:
+      - name: Bless
+        prepared: true
+        link: https://open5e.com/spells/srd-2024_bless
       - name: Divine Favor
         prepared: true
-        link: ""
-      - name: Ensnaring Strike
-        prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_divine-favor
       - name: Heroism
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_heroism
       - name: Searing Smite
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_searing-smite
       - name: Shield of Faith
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_shield-of-faith
       - name: Speak with Animals
         prepared: true
-        link: ""
-      - name: Wrathful Smite
+        link: https://open5e.com/spells/srd-2024_speak-with-animals
+      - name: Shining Smite
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_shining-smite
       - name: Divine Smite
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_divine-smite
 ---
 **Scribe Background [PHB 2024, p. 184]**
 
