@@ -56,6 +56,18 @@ layout: page
         {% endfor %}
       </td>
     </tr>
+     <tr>
+      <th>Skills-Expertise</th>
+      <td colspan="3">
+        {% assign first = true %}
+        {% for skill in page.skills %}
+          {% if skill[1] %}
+            {% unless first %}, {% endunless %}{{ skill[0] }}
+            {% assign first = false %}
+          {% endif %}
+        {% endfor %}
+      </td>
+    </tr>
   </tbody>
 </table>
 
@@ -82,6 +94,31 @@ layout: page
   </tbody>
 </table>
 {% endif %}
+
+{% if page.Skills %}
+<h3>Skills</h3>
+<table>
+  <thead>
+    <tr>
+      {% for skill in page.skills %}
+        <th>{{ ability[0] | upcase }}</th>
+      {% endfor %}
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      {% for skill in page.skills %}
+        {% assign mod = skill[1] | minus: 10 | divided_by: 2 %}
+        <td>
+          {{ skill[1] }}
+          ({% if mod >= 0 %}+{% endif %}{{ mod }})
+        </td>
+      {% endfor %}
+    </tr>
+  </tbody>
+</table>
+{% endif %}
+
 
 {% if page.attacks %}
 <h3>Attacks</h3>
