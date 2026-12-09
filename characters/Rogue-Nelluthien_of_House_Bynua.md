@@ -1,4 +1,6 @@
 ---
+layout: character
+title: Rogue Nelluthien of House Bunya
 dnd_character: true
 class: Rogue (Arcane Trickster)
 level: 4
@@ -22,7 +24,7 @@ abilities:
   int: 14
   wis: 8
   cha: 14
-skills:
+skillsp:
   Athletics: true
   Insight: true
   Investigation: true
@@ -32,6 +34,9 @@ skills:
   Stealth: true
   Survival: true
   Acrobatics: true
+skillse:
+  Slight of Hand: true
+  Stealth: true
 saving_throws:
   dex: true
   int: true
@@ -50,21 +55,24 @@ attacks:
   - name: Rapier
     ability: dex
     proficient: true
-    damage: 1d8
+    to_hit: 6
+    damage: 1d8 +4
     damage_type: piercing
     properties:
       - finesse
   - name: Shortbow
     ability: dex
     proficient: true
-    damage: 1d6
+    to_hit: 6
+    damage: 1d6 +4
     damage_type: piercing
     properties:
       - ammunition
   - name: Dagger
     ability: dex
     proficient: true
-    damage: 1d4
+    to_hit: 6
+    damage: 1d4 +4
     damage_type: piercing
     properties:
       - thrown
@@ -72,6 +80,7 @@ attacks:
   - name: Mind Sliver
     ability: spell save
     proficient: false
+    to_hit: INT 12
     damage: 1d6
     damage_type: psychic adn subtract 1d4 from next saving thow before end of next turn
     properties: []
@@ -97,27 +106,27 @@ traits:
 spells:
   cantrips:
     - name: Dancing Lights
-      link: ""
+      link: https://open5e.com/spells/srd-2024_dancing-lights
     - name: Mage Hand
-      link: ""
+      link: https://open5e.com/spells/srd-2024_mage-hand
     - name: Mind Sliver
-      link: ""
+      link: https://dnd2024.wikidot.com/spell:mind-sliver
   lvl1:
     total_slots: 3
     slots_expended: 0
     learned:
       - name: Charm Person
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_charm-person
       - name: Detect Magic
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_detect-magic
       - name: Fog Cloud
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_fog-cloud
       - name: Silent Image
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_silent-image
 ---
 **Scribe Background [PHB 2024, p. 184]**
 
@@ -131,5 +140,3 @@ spells:
 
 ### Backstory
 Nelluthien is new to the conference scene. They are a board member on the collections committee for the Taldor'i Museum of the Underdark. They came to learn more about museums from the perspective of those who live above ground, especially as they have to deal with sunlight. 
-
-(When I went to print this my browser went all funny and I was told that my connection was no longer secure. So I did not get to print it off. Again, sorry Shawn!)
