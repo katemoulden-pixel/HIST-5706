@@ -32,6 +32,7 @@ saving_throws:
   str: true
   dex: true
 ac: 15
+speed: 30
 proficiencies:
   - "Armor: light armor, medium armor, shields"
   - "Weapons: simple weapons, martial weapons"
