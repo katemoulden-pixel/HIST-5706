@@ -8,3 +8,4 @@ permalink: /characters/
 - [Bard Elelyel](characters/Bard-Elelyel.md)
 - [Cleric Shakyl](characters/Cleric-Shakyl.md)
 - [Druid Kora Fireglen](characters/Druid-Kroa_Fireglen.md)
+- [Fighter Taylen Vereverly](characters/Fighter-TaylenVereverly.md)
