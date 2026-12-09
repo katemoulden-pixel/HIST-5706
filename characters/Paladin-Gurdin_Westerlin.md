@@ -8,6 +8,7 @@ background: Scribe
 ac: 18
 age: 32
 height: 185
+speed: 30
 hit_dice:
   total: 4
   used: 0
