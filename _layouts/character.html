@@ -123,6 +123,47 @@ layout: page
 </table>
 {% endif %}
 
+{% assign spells = page.spells %}
+{% if spells %}
+<section class="spells">
+  <h2>Spells</h2>
+
+  {% if spells.cantrips.size > 0 %}
+    <h3>Cantrips</h3>
+    <ul>
+      {% for spell in spells.cantrips %}
+        <li><a href="{{ spell.link | escape }}">{{ spell.name | escape }}</a></li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+
+  {% if spells.lvl1.learned.size > 0 %}
+    <h3>Level 1 <small>({{ spells.lvl1.total_slots }} slots; {{ spells.lvl1.slots_expended }} expended)</small></h3>
+    <ul>
+      {% for spell in spells.lvl1.learned %}
+        <li>
+          <a href="{{ spell.link | escape }}">{{ spell.name | escape }}</a>
+          {% if spell.prepared %}<span>(prepared)</span>{% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+
+  {% if spells.lvl2.learned.size > 0 %}
+    <h3>Level 2 <small>({{ spells.lvl2.total_slots }} slots; {{ spells.lvl2.slots_expended }} expended)</small></h3>
+    <ul>
+      {% for spell in spells.lvl2.learned %}
+        <li>
+          <a href="{{ spell.link | escape }}">{{ spell.name | escape }}</a>
+          {% if spell.prepared %}<span>(prepared)</span>{% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+</section>
+{% endif %}
+  
+
 <h3>Features, Proficiencies &amp; Gear</h3>
 <table>
   <tbody>
