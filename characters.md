@@ -10,3 +10,4 @@ permalink: /characters/
 - [Druid Kora Fireglen](characters/Druid-Kroa_Fireglen.md)
 - [Fighter Taylen Vereverly](characters/Fighter-TaylenVereverly.md)
 - [Monk-Luna](characters/Monk-Luna.md)
+- [Paladin Gurdin WEsterlin](characters/Paladin-Gurdin_Westerlin.md)
