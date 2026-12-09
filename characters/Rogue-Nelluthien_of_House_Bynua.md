@@ -8,6 +8,7 @@ background: Scribe
 ac: 15
 race: Drow Elf
 age: 258
+speed: 30
 height: 130
 hit_dice:
   total: 4
