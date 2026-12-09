@@ -34,6 +34,8 @@ proficiencies:
   - "Saving Throws: Wisdom, Charisma"
   - "Skills: History, Insight, Persuasion, Religion"
   - "Languages: Common, Gnomish, Halfing"
+currency:
+  gp: 45
 hit_dice:
   total: 4
   used: 0
