@@ -1,4 +1,6 @@
 ---
+layout: character
+title: Ranger Pete Swenewey
 dnd_character: true
 hit_dice:
   total: 4
@@ -15,7 +17,7 @@ abilities:
   int: 10
   wis: 15
   cha: 8
-skills:
+skillsp:
   Animal Handling: true
   Athletics: true
   Investigation: true
@@ -23,6 +25,9 @@ skills:
   Perception: true
   Survival: true
   History: true
+skillse:
+  Perception: ture
+  Survival: true
 saving_throws:
   str: true
   dex: true
@@ -42,61 +47,61 @@ attacks:
   - name: Shortsword
     ability: dex
     proficient: true
-    damage: 1d6
+    to_hit: 6
+    damage: 1d6 +4
     damage_type: piercing
     properties:
       - versatile
   - name: Longbow
     ability: dex
     proficient: true
-    damage: 1d8
+    to_hit: 6
+    damage: 1d8 +4
     damage_type: piercing
     properties:
       - ammunition
   - name: Starry Wisp
     ability: spell
     proficient: false
+    to_hit: 4
     damage: 1d8
     damage_type: radient
     properties: []
-  - name: Dreadful Strike
-    ability: ""
-    proficient: false
-    damage: 1d4
-    damage_type: psychic
-    properties: []
 spellcasting: wis
 spells:
+  sability: wis
+  ssave: 12
+  sattack: 4
   cantrips:
     - name: Guidance
-      link: ""
+      link: https://open5e.com/spells/srd-2024_guidance
     - name: Starry Wisp
-      link: ""
+      link: https://open5e.com/spells/srd-2024_starry-wisp
   lvl1:
     total_slots: 3
     slots_expended: 0
     learned:
       - name: Charm Person
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_charm-person
       - name: Cure Wounds
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_cure-wounds
       - name: Ensnaring Stirke
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_ensnaring-strike
       - name: Entangle
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_entangle
       - name: Fog Cloud
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_fog-cloud
       - name: Goodberry
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_goodberry
       - name: Hunter's Mark
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_hunters-mark
 traits:
   - Resourceful (gain Heroic Inspiration after each long Rest)
   - Skillful (Animal Handling proficiency)
