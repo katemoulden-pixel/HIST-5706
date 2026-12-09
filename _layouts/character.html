@@ -106,16 +106,6 @@ layout: page
     </tr>
   </thead>
   <tbody>
-    <tr>
-      {% for skill in page.skills %}
-        {% assign mod = skill[1] | minus: 10 | divided_by: 2 %}
-        <td>
-          {{ skill[1] }}
-          ({% if mod >= 0 %}+{% endif %}{{ mod }})
-        </td>
-      {% endfor %}
-    </tr>
-  </tbody>
 </table>
 {% endif %}
 
