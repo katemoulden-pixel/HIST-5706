@@ -88,6 +88,9 @@ traits:
   - Open Hand Technique (add addle, push, or topple to flurry of blows)
   - Slow Fall (-20 damage)
 spells:
+  sability: cha
+  ssave: 9
+  sattack: 1
   cantrips:
     - name: Light
       link: https://open5e.com/spells/srd-2024_light
