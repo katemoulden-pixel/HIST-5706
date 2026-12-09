@@ -7,6 +7,7 @@ level: 4
 background: Noble
 ac: 18
 height: 163
+speed: 30
 age: 27
 hit_dice:
   total: 4
