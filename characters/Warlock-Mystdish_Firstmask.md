@@ -1,4 +1,6 @@
 ---
+layout: character
+title: Warlock Mystdish Firstmask
 dnd_character: true
 class: Warlock (Archfey Patron)
 level: 4
@@ -21,7 +23,7 @@ abilities:
   int: 9
   wis: 12
   cha: 15
-skills:
+skillsp:
   Arcana: true
   Deception: true
   History: true
@@ -48,19 +50,22 @@ attacks:
   - name: Scimitar (Pact Weapon)
     ability: charisma
     proficient: true
-    damage: 1d6
+    to_hit: 5
+    damage: 1d6 +3
     damage_type: slashing, necrotic, psychic, or radiant damage. Counts as magical weapon.
     properties: []
   - name: Dagger
     ability: charisma
     proficient: true
-    damage: 1d4
+    to_hit: 5
+    damage: 1d4 + 3
     damage_type: piercing
     properties: []
   - name: Light Crossbow
     ability: dex
     proficient: true
-    damage: 1d8
+    to_hit: 5
+    damage: 1d8 +3
     damage_type: piercing
     properties:
       - two-handed
@@ -68,53 +73,57 @@ attacks:
   - name: Eldritch Blast
     ability: spell
     proficient: false
-    damage: 1d10
+    to_hit: 4
+    damage: 1d10 +3
     damage_type: force
     properties: []
 spellcasting: cha
 spells:
+  sability: cha
+  ssave: 12
+  sattack: 4
   cantrips:
     - name: Eldritch Blast
-      link: ""
+      link: https://open5e.com/spells/srd-2024_eldritch-blast
     - name: Poison Spray
-      link: ""
+      link: https://open5e.com/spells/srd-2024_poison-spray
     - name: Prestidigitation
-      link: ""
+      link: https://open5e.com/spells/srd-2024_prestidigitation
   lvl1:
     total_slots: 0
     slots_expended: 0
     learned:
       - name: Armor of Agathys
         prepared: true
-        link: ""
+        link: https://dnd2024.wikidot.com/spell:armor-of-agathys
       - name: Charm Person
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_charm-person
       - name: Invisibility
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_invisibility
       - name: Disguise Self
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_disguise-self
   lvl2:
     total_slots: 2
     slots_expended: 0
     learned:
       - name: Armor of Agathys
         prepared: true
-        link: ""
+        link: https://dnd2024.wikidot.com/spell:armor-of-agathys
       - name: Charm Person
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_charm-person
       - name: Invisibility
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_invisibility
       - name: Hex
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_hex
       - name: Misty Step
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_misty-step
 traits:
   - Darkvision (120 feet)
   - Dwarven Resilience (versus poison)
