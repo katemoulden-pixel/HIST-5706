@@ -1,6 +1,6 @@
 ---
 layout: character
-title: "Cleric: Shakyl"
+title: Cleric Shakyl
 dnd_character: true
 class: Cleric (Light Domain)
 level: 4
