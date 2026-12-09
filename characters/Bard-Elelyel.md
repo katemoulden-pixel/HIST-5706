@@ -76,9 +76,9 @@ attacks:
       - light
       - thrown
 spells:
-  ability: cha
-  save: 13
-  attack: 5
+    ability: cha
+    save: 13
+    attack: 5
   cantrips:
     - name: Vicious Mockery
       link: https://open5e.com/spells/srd-2024_vicious-mockery
