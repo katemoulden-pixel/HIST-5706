@@ -8,6 +8,7 @@ background: Scribe
 ac: 12
 race: Aasimar
 age: 22
+speed: 30
 hit_dice:
   total: 4
   used: 0
