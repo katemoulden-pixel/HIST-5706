@@ -25,7 +25,7 @@ abilities:
   int: 10
   wis: 13
   cha: 8
-skills:
+skillsp:
   Animal Handling: true
   Athletics: true
   Intimidation: true
@@ -33,9 +33,21 @@ skills:
   Nature: true
   Perception: true
   Survival: true
+skillse:
+  None
 saving_throws:
   str: true
   con: true
+  wis: false
+  int: false
+  cha: false
+  dex: false
+Skills:
+  Acrobatics: 2
+  Animal Handling: 3
+  Arcana: 0
+  Athletics: 5
+  Deception: -1
 proficiencies:
   - "Armor: light armor, medium armor, shields"
   - "Weapons: simple weapons, martial weapons"
