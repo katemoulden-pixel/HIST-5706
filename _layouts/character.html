@@ -95,21 +95,6 @@ layout: page
 </table>
 {% endif %}
 
-{% if page.Skills %}
-<h3>Skills</h3>
-<table>
-  <thead>
-    <tr>
-      {% for skill in page.skills %}
-        <th>{{ skill[0] | upcase }}</th>
-      {% endfor %}
-    </tr>
-  </thead>
-  <tbody>
-</table>
-{% endif %}
-
-
 {% if page.attacks %}
 <h3>Attacks</h3>
 <table>
