@@ -77,9 +77,9 @@ traits:
   - Radiance of the Dawn (Channel Divinity to end Darkness; 2d10+4Levl radiant damage, CON save for half damage)
   - Warding Flare (4 times betw. long rests, reaction to give attack disadv.)
 spells:
-sability: wis
-ssave: 14
-sattack: 6
+  sability: wis
+  ssave: 14
+  sattack: 6
   cantrips:
     - name: Guidance
       link: https://open5e.com/spells/srd-2024_guidance
