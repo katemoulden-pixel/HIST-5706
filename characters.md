@@ -12,3 +12,4 @@ permalink: /characters/
 - [Monk-Luna](characters/Monk-Luna.md)
 - [Paladin Gurdin WEsterlin](characters/Paladin-Gurdin_Westerlin.md)
 - [Ranger Pete Swenwey](characters/Ranger-Pete_Swenewey.md)
+- [Rogue Nelluthien of House Bynua](characters/Rogue-Nelluthien_of_House_Bynua.md)
