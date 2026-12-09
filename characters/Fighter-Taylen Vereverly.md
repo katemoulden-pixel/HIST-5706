@@ -1,4 +1,6 @@
 ---
+layout: character
+title: Fighter Taylen Vereverly
 dnd_character: true
 class: Fighter (Eldritch Knight)
 level: 4
@@ -21,7 +23,7 @@ abilities:
   int: 10
   wis: 8
   cha: 13
-skills:
+skillsp:
   Animal Handling: true
   Athletics: true
   History: true
@@ -42,35 +44,42 @@ attacks:
   - name: Battleaxe
     ability: str
     proficient: true
-    damage: 1d8
+    to_hit: 6
+    damage: 1d8 +4
     damage_type: slashing
     properties:
       - reach
   - name: Battleaxe
     ability: str
     proficient: true
-    damage: 1d10
+    to_hit: 6
+    damage: 1d10 +4
     damage_type: slashing
     properties:
       - two-handed
+      -  Topple: On hit target must DC 14 CON save or fall prone.
   - name: Javelin
     ability: str
     proficient: true
-    damage: 1d6
+    to_hit: 6
+    damage: 1d6 +4
     damage_type: piercing
     properties:
       - thrown
       - reach
+      - On damage target's speed reduced by 10 f
   - name: Unarmed Strike
     ability: str
     proficient: true
-    damage: 1d4
+    to_hit: 6
+    damage: 1d4 +4
     damage_type: bludgeoning
     properties:
       - reach
   - name: Shocking Grasp
     ability: spell
     proficient: false
+    to_hit: 2
     damage: 1d8
     damage_type: lightning
     properties: []
@@ -88,23 +97,26 @@ traits:
   - Tactical Mind (use Second Wind to boost ability check)
   - War Bond (summon bonded 2 weapons)
 spells:
+  sability: int
+  ssave: 10
+  sattack: 2
   cantrips: []
   lvl1:
     total_slots: 3
     slots_expended: 0
     learned:
       - name: Burning Hands
-        prepared: false
-        link: ""
+        prepared: true
+        link: https://open5e.com/spells/srd-2024_burning-hands
       - name: Jump
-        prepared: false
-        link: ""
+        prepared: true
+        link: https://open5e.com/spells/srd-2024_jump
       - name: Magic Missile
-        prepared: false
-        link: ""
+        prepared: true
+        link: (https://open5e.com/spells/srd-2024_magic-missile)
       - name: Shield
-        prepared: false
-        link: ""
+        prepared: true
+        link: https://open5e.com/spells/srd-2024_shield
 currency:
   gp: 43
 inventory:
