@@ -7,6 +7,7 @@ class: Barbarian
 background: Scribe
 ac: 14
 level: 4
+speed: 30
 age: 32
 race: Orc
 height: 193
