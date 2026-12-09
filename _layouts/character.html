@@ -48,7 +48,7 @@ layout: page
       <th>Skills-Proficient</th>
       <td colspan="3">
         {% assign first = true %}
-        {% for skill in page.skills %}
+        {% for skill in page.skillsp %}
           {% if skill[1] %}
             {% unless first %}, {% endunless %}{{ skill[0] }}
             {% assign first = false %}
@@ -60,7 +60,7 @@ layout: page
       <th>Skills-Expertise</th>
       <td colspan="3">
         {% assign first = true %}
-        {% for skill in page.skills %}
+        {% for skill in page.skillse %}
           {% if skill[1] %}
             {% unless first %}, {% endunless %}{{ skill[0] }}
             {% assign first = false %}
