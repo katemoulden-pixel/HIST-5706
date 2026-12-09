@@ -7,6 +7,7 @@ level: 4
 background: Scribe
 ac: 15
 height: 165
+speed: 30
 hit_dice:
   total: 4
   used: 0
