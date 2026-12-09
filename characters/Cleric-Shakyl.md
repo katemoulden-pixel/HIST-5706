@@ -62,6 +62,7 @@ attacks:
   - name: Sacred Flame
     ability: spell
     proficient: false
+    to_hid: DEX save
     damage: 1d8
     damage_type: radiant
     properties: []
