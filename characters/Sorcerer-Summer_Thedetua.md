@@ -1,4 +1,6 @@
 ---
+layout: character
+title: Sorcerer Summer Thedetua
 dnd_character: true
 class: Sorcerer (Wild Magic)
 level: 4
@@ -20,7 +22,7 @@ abilities:
   int: 13
   wis: 8
   cha: 17
-skills:
+skillsp:
   Arcana: true
   Deception: true
   Intimidation: true
@@ -47,20 +49,23 @@ attacks:
   - name: Quarterstaff
     ability: str
     proficient: true
-    damage: 1d6
+    to_hit: 2
+    damage: 1d6 +1
     damage_type: bludgeoning
     properties: []
   - name: Quarterstaff (two-handed)
     ability: str
     proficient: true
-    damage: 1d8
+    to_hit: 3
+    damage: 1d8 +1
     damage_type: bludgeoning
     properties:
       - two-handed
   - name: Dagger
     ability: dex
     proficient: true
-    damage: 1d4
+    to_hit: +5
+    damage: 1d4 +3
     damage_type: piercing
     properties:
       - light
@@ -68,51 +73,55 @@ attacks:
   - name: Socerous Burst
     ability: spell
     proficient: false
+    to_hit: 5
     damage: 1d8
     damage_type: choice of acid, cold, fire, lightning, poison, psychic, or thunder damage; extra d8s on rolls of 8.
     properties: []
 spellcasting: cha
 spells:
+  sability: cha
+  ssave: 13
+  sattack: 5
   cantrips:
     - name: Light
-      link: ""
+      link: https://open5e.com/spells/srd-2024_light
     - name: Mage Hand
-      link: ""
+      link: https://open5e.com/spells/srd-2024_mage-hand
     - name: Prestidigitation
-      link: ""
+      link: https://open5e.com/spells/srd-2024_prestidigitation
     - name: Shocking Grasp
-      link: ""
+      link: https://open5e.com/spells/srd-2024_shocking-grasp
     - name: Sorcerous Burst
-      link: ""
+      link: https://open5e.com/spells/srd-2024_sorcerous-burst
   lvl1:
     total_slots: 4
     slots_expended: 0
     learned:
       - name: Burning Hands
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_burning-hands
       - name: Detect Magic
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_detect-magic
       - name: Mage Armor
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_mage-armor
       - name: Shield
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_shield
   lvl2:
     total_slots: 0
     slots_expended: 0
     learned:
       - name: Blindness/Deafness
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_blindnessdeafness
       - name: Invisibility
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_invisibility
       - name: Spider Climb
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_spider-climb
 traits:
   - "Giant Ancestry: Cloud's Jaunt (2 times betw. long rests, teleport 30 ft.)"
   - Powerful Build (adv. to end Grappled condition; also carry, push, drag, lift as if one size larger)
