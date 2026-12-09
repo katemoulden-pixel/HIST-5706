@@ -1,4 +1,6 @@
 ---
+layout: character
+title: Wizard Aran of Chronias
 dnd_character: true
 class: Wizard (Diviner)
 level: 4
@@ -24,7 +26,7 @@ abilities:
 saving_throws:
   int: true
   wis: true
-skills:
+skillsp:
   Arcana: true
   History: true
   Investigation: true
@@ -47,27 +49,31 @@ attacks:
   - name: Quarterstaff
     ability: str
     proficient: true
-    damage: 1d6
+    to_hit: 1
+    damage: 1d6 -1
     damage_type: bludgeoning
     properties:
       - reach
   - name: Quarterstaff (two-handed)
     ability: str
     proficient: true
-    damage: 1d8
+    to_hit: 1
+    damage: 1d8 -1
     damage_type: bludgeoning
     properties:
       - two-handed
   - name: Dagger
     ability: dex
     proficient: true
-    damage: 1d4
+    to_hit: 4
+    damage: 1d4 +2
     damage_type: piercing
     properties:
       - thrown
   - name: Ray of Frost
     ability: spell
     proficient: false
+    to_hit: 6
     damage: 1d8
     damage_type: cold
     properties: []
@@ -85,49 +91,52 @@ traits:
   - Divination Savant (automatic spells to spellbook)
   - Portent (betw. long rests, roll two d20 and use results whenever)
 spells:
+  sability: int
+  ssave: 14
+  sattack: 6
   cantrips:
     - name: Light
-      link: ""
+      link: https://open5e.com/spells/srd-2024_light
     - name: Mage Hand
-      link: ""
+      link: https://open5e.com/spells/srd-2024_mage-hand
     - name: Minor Illusion
-      link: ""
+      link: https://open5e.com/spells/srd-2024_minor-illusion
     - name: Prestidigitation
-      link: ""
+      link: https://open5e.com/spells/srd-2024_prestidigitation
     - name: Ray of Frost
-      link: ""
+      link: https://open5e.com/spells/srd-2024_ray-of-frost
   lvl1:
     total_slots: 4
     slots_expended: 0
     learned:
       - name: Chromatic Orb
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_chromatic-orb
       - name: Detect Magic (R)
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_detect-magic
       - name: Comprehend Languages (R)
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_comprehend-languages
       - name: False Life
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_false-life
       - name: Mage Armor
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_mage-armor
   lvl2:
     total_slots: 3
     slots_expended: 0
     learned:
       - name: Augury
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_augury
       - name: Misty Step
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_misty-step
       - name: Scorching Ray
         prepared: true
-        link: ""
+        link: https://open5e.com/spells/srd-2024_scorching-ray
 ---
 **Scribe Background [PHB 2024, p. 184]**
 
