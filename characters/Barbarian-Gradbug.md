@@ -38,7 +38,7 @@ skillse:
 saving_throws:
   str: true
   con: true
-Skills:
+skills:
   Acrobatics: 2
   Animal Handling: 3
   Arcana: 0
