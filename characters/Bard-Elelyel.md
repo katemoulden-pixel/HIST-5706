@@ -24,7 +24,7 @@ abilities:
   int: 14
   wis: 8
   cha: 17
-skills:
+skillsp:
   Arcana: true
   Deception: true
   History: true
