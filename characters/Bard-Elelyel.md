@@ -55,7 +55,6 @@ currency:
 inventory:
   - "Carried Gear [PHB 2024, p. 213]: leather armor (AC 11), rapier, dagger, two (2) daggers, entertainer's pack (backpack, a bedroll, 2 costumes, 5 candles, 5 days' rations, a waterskin, disguise kit), calligrapher's supplies (pens, papers, special inks), lyre (musical instrument), belt pouch, set of fine clothes, lamp, oil (3 flasks), parchment (12 sheets). (This load is about 80 lbs.; add 1 lb. per 50 coins carried.)"
   - alchemy jug
-spellcasting: cha
 attacks:
   - name: Dagger
     ability: dex
@@ -77,6 +76,9 @@ attacks:
       - light
       - thrown
 spells:
+  ability: cha
+  save: 13
+  attack: 5
   cantrips:
     - name: Vicious Mockery
       link: https://open5e.com/spells/srd-2024_vicious-mockery
