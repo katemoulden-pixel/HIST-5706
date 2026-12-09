@@ -38,10 +38,6 @@ skillse:
 saving_throws:
   str: true
   con: true
-  wis: false
-  int: false
-  cha: false
-  dex: false
 Skills:
   Acrobatics: 2
   Animal Handling: 3
