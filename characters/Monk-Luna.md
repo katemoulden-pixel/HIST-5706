@@ -1,4 +1,6 @@
 ---
+layout: character
+title: Monk Luna
 dnd_character: true
 class: Monk (Warrior of the Open Hand)
 race: Aasimar
@@ -22,7 +24,7 @@ abilities:
   int: 10
   wis: 16
   cha: 8
-skills:
+skillsp:
   Acrobatics: true
   Athletics: true
   History: true
@@ -48,20 +50,23 @@ attacks:
   - name: Martial Arts
     ability: dex
     proficient: true
-    damage: 1d6
+    to_hit: +5
+    damage: 1d6 +3
     damage_type: bludgeoning
     properties: []
   - name: Unarmed Strike
     ability: str
     proficient: true
+    to_hit: 5
     damage: "4"
     damage_type: bludeoning
     properties:
       - reach
-  - name: DArt
+  - name: Dart
     ability: dex
     proficient: true
-    damage: 1d4
+    to_hit: 5
+    damage: 1d4 +3
     damage_type: piercing
     properties:
       - finesse
@@ -85,14 +90,14 @@ traits:
 spells:
   cantrips:
     - name: Light
-      link: ""
+      link: https://open5e.com/spells/srd-2024_light
   lvl1:
     total_slots: 1
     slots_expended: 0
     learned:
       - name: Detect Thoughts
-        prepared: false
-        link: ""
+        prepared: true
+        link: https://open5e.com/spells/srd-2024_detect-thoughts
 spellcasting: cha
 ---
 **Scribe Background [PHB 2024, p. 184]**
