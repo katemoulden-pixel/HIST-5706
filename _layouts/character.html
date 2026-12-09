@@ -127,7 +127,27 @@ layout: page
 {% if spells %}
 <section class="spells">
   <h2>Spells</h2>
-
+  <table>
+  <thead>
+    <tr>
+      <th>Ability</th>
+      <th>Save</th>
+      <th>Attack</th>
+    </tr>
+  </thead>
+  <tbody>
+    
+  {% for atk in page.spells %}
+      <tr>
+        <td>{{ atk.ability | upcase }}</td>
+        <td>{{ atk.save }}</td>
+        <td>{{ atk.attack }}</td>
+      </tr>
+     {% endfor %}
+  </tbody>
+</table>
+{% endif %}
+  
   {% if spells.cantrips.size > 0 %}
     <h3>Cantrips</h3>
     <ul>
