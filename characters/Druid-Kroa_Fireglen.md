@@ -22,7 +22,7 @@ abilities:
   int: 12
   wis: 17
   cha: 8
-skills:
+skillsp:
   Animal Handling: true
   Insight: true
   Medicine: true
