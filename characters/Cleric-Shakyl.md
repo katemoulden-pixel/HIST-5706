@@ -53,7 +53,7 @@ attacks:
   - name: Light Crossboq
     ability: dex
     proficient: true
-    to_hit; 1
+    to_hit: 1
     damage: 1d8 
     damage_type: piercing
     properties: []
