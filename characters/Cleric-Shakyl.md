@@ -8,6 +8,7 @@ background: Acolyte
 ac: 16
 race: Forest Gnome
 age: 65
+speed: 25
 hp:
   current: 31
   max: 0
