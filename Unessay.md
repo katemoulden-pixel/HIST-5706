@@ -683,7 +683,7 @@ When building my character sheets I wanted to make the built-in spellcasting sec
 
 While I was not happy to use AI, I knew that given my limited coding knowledge I was not going to be able write the code in a timely manner that would not result in a breakdown. Therefore, to save myself the time and emotional anguish I elected to use the resources at my disposal.
 
-A link to my conversation can be found here: 
+A link to my conversation can be found here: [Copilot Link](tue_dec_08_2026_rendering_spells_in_jekyll_markdown_files.md) 
 
 ### Bibliography
 
