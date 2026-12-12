@@ -687,19 +687,16 @@ A link to my conversation can be found here:
 
 ### Bibliography
 
- Allen, Moses. *Dungeons and Dragons as Game-Based Learning*. PhD. Dissertation, University of New Mexico. May 2026. [Dungeons and Dragons as Game-Based Learning - ProQuest](https://www.proquest.com/docview/3353147843?pq-origsite=primo)
+Allen, Moses. *Dungeons and Dragons as Game-Based Learning*. PhD. Dissertation, University of New Mexico. May 2026. [Dungeons and Dragons as Game-Based Learning - ProQuest](https://www.proquest.com/docview/3353147843?pq-origsite=primo)
  
+D&D Beyond [D&D Beyond website](https://www.dndbeyond.com/en)
 
- Jantke, K. P. and T. Hume. "Effective learning through meaning construction in digital role playing games." *2015 IEEE International Conference on Consumer Electronics (ICCE)*, Las Vegas, NV, USA, 2015, pp. 653-656, doi: 10.1109/ICCE.2015.7066566.  [Effective learning through meaning construction in digital role playing games | IEEE Conference Publication | IEEE Xplore](https://ieeexplore-ieee-org.proxy.library.carleton.ca/document/7066566)
+Fast Character [fastcharacter.com](https://fastcharacter.com/)
 
- 
- Nowviskie, Bethany. "Resistance in the Materials" Blog, January 4, 2013. [resistance in the materials – Bethany Nowviskie](https://nowviskie.org/2013/resistance-in-the-materials/)
+Jantke, K. P. and T. Hume. "Effective learning through meaning construction in digital role playing games." *2015 IEEE International Conference on Consumer Electronics (ICCE)*, Las Vegas, NV, USA, 2015, pp. 653-656, doi: 10.1109/ICCE.2015.7066566.  [Effective learning through meaning construction in digital role playing games | IEEE Conference Publication | IEEE Xplore](https://ieeexplore-ieee-org.proxy.library.carleton.ca/document/7066566)
+
+Nowviskie, Bethany. "Resistance in the Materials" Blog, January 4, 2013. [resistance in the materials – Bethany Nowviskie](https://nowviskie.org/2013/resistance-in-the-materials/)
 
 Petousi, Dimitra, et. al. "The Intersection of Play and History: Integrating Historical Content in Tabletop Role-Playing Games for Education." *FDG '25: Proceedings of the 20th International Conference on the Foundations of Digital Games* no. 44, (2025): 1-11. [The Intersection of Play and History: Integrating Historical Content in Tabletop Role-Playing Games for Education | Proceedings of the 20th International Conference on the Foundations of Digital Games](https://dl.acm.org/doi/10.1145/3723498.3723811) 
 
-
 Tracy, Daniel G and Elizabeth Massa Hoiem. "Scaffolding and Play Approaches to Digital Humanities Pedagogy: Assessment and Iteration in Topically-Driven Courses." *Digital Humanities Quarterly* 11, no. 4 (2017). [Scaffolding and Play Approaches to Digital Humanities Pedagogy: Assessment and Iteration in Topically-Driven Courses - ProQuest](https://www.proquest.com/openview/99c95e5723838a2193cff12df99b8ad2/1?pq-origsite=gscholar&cbl=5124193)
-
-
-
-
